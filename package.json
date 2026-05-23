@@ -7,20 +7,29 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "start-server-and-test 'vite --host 127.0.0.1 --port 45173 --strictPort' http://127.0.0.1:45173 'cypress run --browser electron'",
+    "e2e:open": "cypress open"
   },
   "dependencies": {
     "@reduxjs/toolkit": "^2.5.1",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-redux": "^9.2.0",
-    "react-router-dom": "^7.1.5"
+    "react-router-dom": "^7.1.5",
+    "styled-components": "^6.4.2"
   },
   "devDependencies": {
     "@eslint/js": "^9.25.0",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
     "@types/react": "^19.1.2",
     "@types/react-dom": "^19.1.2",
     "@vitejs/plugin-react": "^4.4.1",
+    "cypress": "^15.15.0",
     "eslint": "^9.25.0",
     "eslint-config-dicodingacademy": "^0.9.5",
     "eslint-plugin-import": "^2.31.0",
@@ -29,6 +38,9 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.19",
     "globals": "^16.0.0",
-    "vite": "^6.3.5"
+    "jsdom": "^29.1.1",
+    "start-server-and-test": "^3.0.5",
+    "vite": "^6.3.5",
+    "vitest": "^4.1.7"
   }
 }
